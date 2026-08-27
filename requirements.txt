@@ -1,0 +1,5 @@
+# Rasa Customer Support Chatbot
+rasa==3.6.21
+rasa-sdk==3.6.2
+streamlit
+requests

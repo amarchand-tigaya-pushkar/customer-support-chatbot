@@ -1,0 +1,43 @@
+version: "3.1"
+
+rules:
+
+  - rule: Say goodbye anytime the user says goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - rule: Say hello
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - rule: Respond to product information
+    steps:
+      - intent: product_info
+      - action: utter_product_info
+
+  - rule: Respond to delivery time
+    steps:
+      - intent: delivery_time
+      - action: utter_delivery_time
+
+  - rule: Respond to refund policy
+    steps:
+      - intent: refund_policy
+      - action: utter_refund_policy
+
+  - rule: Respond to complaint
+    steps:
+      - intent: complaint
+      - action: utter_complaint
+
+  - rule: Respond to contact support
+    steps:
+      - intent: contact_support
+      - action: utter_contact_support
+
+  - rule: Check order status
+    steps:
+      - intent: check_order_status
+      - action: utter_check_order_status

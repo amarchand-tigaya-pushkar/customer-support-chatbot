@@ -1,0 +1,68 @@
+version: "3.1"
+
+nlu:
+
+- intent: greet
+  examples: |
+    - hello
+    - hi
+    - hey
+    - good morning
+    - good evening
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - talk to you later
+
+- intent: product_info
+  examples: |
+    - tell me about the product
+    - I want product information
+    - what products do you have
+    - give me product details
+    - I need information about a product
+
+- intent: delivery_time
+  examples: |
+    - how long will delivery take
+    - when will my order arrive
+    - how many days for delivery
+    - what is the delivery time
+    - when can I expect my order
+
+- intent: refund_policy
+  examples: |
+    - what is your refund policy
+    - how can I get a refund
+    - I want a refund
+    - can I get my money back
+    - tell me about refunds
+
+- intent: complaint
+  examples: |
+    - I want to make a complaint
+    - I have a complaint
+    - I am unhappy with my order
+    - my order has a problem
+    - I want to report a problem
+
+- intent: contact_support
+  examples: |
+    - how can I contact support
+    - I want to talk to customer support
+    - contact customer service
+    - I need help from support
+    - how do I reach support
+
+- intent: check_order_status
+  examples: |
+    - I want to track my order
+    - where is my order
+    - check my order status
+    - track my order
+    - what is the status of my order
+    - where is my package
+    - can you tell me where my order is
