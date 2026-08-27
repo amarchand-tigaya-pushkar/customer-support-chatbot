@@ -7,4 +7,4 @@ __pycache__/
 models/
 *.log
 
-.env
+.env.rasa/
