@@ -285,7 +285,7 @@ Through this project, the following concepts are demonstrated:
 
 ## Author
 
-**Moto**
+**AMAR**
 
 Data Science & AI Project Portfolio
 
